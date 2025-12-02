@@ -1,0 +1,25 @@
+{
+  "name": "reactbasic",
+  "version": "1.0.0",
+  "description": "\"Learing React\"",
+  "homepage": "https://github.com/Sumit1952/React-Basic#readme",
+  "bugs": {
+    "url": "https://github.com/Sumit1952/React-Basic/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sumit1952/React-Basic.git"
+  },
+  "license": "ISC",
+  "author": "Sumit Chaudhari",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "parcel": "^2.16.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
